@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thủ tục hành chính - Demo VPĐKĐĐ Thanh Hóa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container topbar">
+        <div class="brand"><div class="logo">TH</div><div><p class="sub">TRANG THÔNG TIN ĐIỆN TỬ</p><h1>Văn phòng Đăng ký đất đai Thanh Hóa</h1></div></div>
+        <div class="header-actions"><span>Hotline: 02373.123.456</span><a class="btn primary" href="./dich-vu-cong.html">Dịch vụ công trực tuyến</a></div>
+      </div>
+      <nav class="nav"><div class="container nav-wrap"><button id="menuBtn" class="menu-btn">☰</button><ul id="menuList"><li><a href="../index.html">Trang chủ</a></li><li><a href="./thu-tuc.html">Thủ tục hành chính</a></li><li><a href="./tra-cuu.html">Tra cứu hồ sơ</a></li><li><a href="./dich-vu-cong.html">Dịch vụ công</a></li><li><a href="./van-ban.html">Văn bản</a></li><li><a href="./hoi-dap.html">Hỏi đáp</a></li><li><a href="./lien-he.html">Liên hệ</a></li></ul></div></nav>
+    </header>
+
+    <main class="page container">
+      <div class="page-head">
+        <h2>Thủ tục hành chính</h2>
+        <p>Tra cứu danh mục thủ tục và nộp hồ sơ trực tuyến.</p>
+      </div>
+      <div class="page-block" style="margin-top:12px;">
+        <input id="procedureSearch" class="input" type="text" placeholder="Tìm theo mã thủ tục, tên thủ tục, lĩnh vực..." />
+      </div>
+      <div class="page-block" style="margin-top:12px; overflow:auto;">
+        <table class="table">
+          <thead>
+            <tr><th>Mã</th><th>Tên thủ tục</th><th>Lĩnh vực</th><th>Thời hạn</th><th>Mức DV</th><th>Thao tác</th></tr>
+          </thead>
+          <tbody id="procedureRows"></tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer class="site-footer"><div class="container"><p><strong>Văn phòng Đăng ký đất đai Thanh Hóa</strong></p></div></footer>
+    <script src="../js/data.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

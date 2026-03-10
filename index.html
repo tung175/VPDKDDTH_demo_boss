@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo Cổng thông tin - VPĐKĐĐ Thanh Hóa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <div class="container topbar">
+        <div class="brand">
+          <div class="logo">TH</div>
+          <div>
+            <p class="sub">CỔNG THÔNG TIN ĐIỆN TỬ</p>
+            <h1>Văn phòng Đăng ký đất đai Thanh Hóa</h1>
+          </div>
+        </div>
+        <div class="header-actions">
+          <span>Hotline: 02373.123.456</span>
+          <a class="btn primary" href="./pages/dich-vu-cong.html">Dịch vụ công trực tuyến</a>
+        </div>
+      </div>
+      <nav class="nav">
+        <div class="container nav-wrap">
+          <button id="menuBtn" class="menu-btn" aria-label="Mở menu">☰</button>
+          <ul id="menuList">
+            <li><a href="./index.html">Trang chủ</a></li>
+            <li><a href="./pages/thu-tuc.html">Thủ tục hành chính</a></li>
+            <li><a href="./pages/tra-cuu.html">Tra cứu hồ sơ</a></li>
+            <li><a href="./pages/dich-vu-cong.html">Dịch vụ công</a></li>
+            <li><a href="./pages/van-ban.html">Văn bản</a></li>
+            <li><a href="./pages/hoi-dap.html">Hỏi đáp</a></li>
+            <li><a href="./pages/lien-he.html">Liên hệ</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="container hero-modern">
+        <div class="hero-visual">
+          <div class="hero-tag">Chuyển đổi số trong quản lý đất đai</div>
+          <h2>Minh bạch – Nhanh gọn – Thân thiện với người dân</h2>
+          <p>Tra cứu hồ sơ, nộp dịch vụ công trực tuyến và tiếp cận thông tin pháp lý dễ dàng.</p>
+          <form class="search-bar" action="./pages/thu-tuc.html">
+            <input name="q" type="text" placeholder="Tìm thủ tục, tra cứu mã hồ sơ..." />
+            <button class="btn primary" type="submit">Tìm kiếm</button>
+          </form>
+          <div class="quick-actions">
+            <a class="action" href="./pages/tra-cuu.html">Tra cứu hồ sơ</a>
+            <a class="action" href="./pages/thu-tuc.html">Danh mục thủ tục</a>
+            <a class="action" href="./pages/dich-vu-cong.html">Nộp hồ sơ trực tuyến</a>
+            <a class="action" href="./pages/lien-he.html">Lịch tiếp dân</a>
+          </div>
+        </div>
+        <aside class="hero-side">
+          <div class="panel-card">
+            <div class="panel-head">
+              <h3>Thông báo mới</h3>
+              <a href="./pages/van-ban.html">Xem tất cả</a>
+            </div>
+            <ul id="homeNotices" class="list-compact"></ul>
+          </div>
+          <div class="panel-card highlight">
+            <h4>Cổng dịch vụ công</h4>
+            <p>Nộp hồ sơ trực tuyến mức độ 3–4.</p>
+            <a class="btn ghost" href="./pages/dich-vu-cong.html">Truy cập ngay</a>
+          </div>
+        </aside>
+      </section>
+
+      <section class="container stats">
+        <div class="stat-card">
+          <p>Hồ sơ đang xử lý</p>
+          <h3>1.245</h3>
+        </div>
+        <div class="stat-card">
+          <p>Hồ sơ đúng hạn</p>
+          <h3>96%</h3>
+        </div>
+        <div class="stat-card">
+          <p>Dịch vụ mức độ 4</p>
+          <h3>32</h3>
+        </div>
+        <div class="stat-card">
+          <p>Tra cứu tháng này</p>
+          <h3>18.540</h3>
+        </div>
+      </section>
+
+      <section class="container section">
+        <div class="section-head">
+          <h3>Dịch vụ công nổi bật</h3>
+          <a href="./pages/dich-vu-cong.html">Xem tất cả</a>
+        </div>
+        <div id="serviceGrid" class="service-grid"></div>
+      </section>
+
+      <section class="container section two-col-modern">
+        <div>
+          <div class="section-head">
+            <h3>Tin tức - Hoạt động</h3>
+            <a href="#">Xem tất cả</a>
+          </div>
+          <div id="newsList" class="news-modern"></div>
+        </div>
+        <aside class="right-stack">
+          <div class="panel-card">
+            <h4>Thao tác nhanh</h4>
+            <div class="quick-grid">
+              <a href="./pages/tra-cuu.html">Tra cứu hồ sơ</a>
+              <a href="./pages/thu-tuc.html">Tải biểu mẫu</a>
+              <a href="./pages/van-ban.html">Văn bản pháp luật</a>
+              <a href="./pages/hoi-dap.html">Hỏi đáp trực tuyến</a>
+            </div>
+          </div>
+          <div class="panel-card">
+            <h4>Hỗ trợ công dân</h4>
+            <p>Gọi đường dây nóng hoặc gửi phản ánh trực tuyến.</p>
+            <div class="hotline">02373.123.456</div>
+            <a class="btn primary" href="./pages/lien-he.html">Gửi phản ánh</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p><strong>Văn phòng Đăng ký đất đai Thanh Hóa</strong></p>
+          <p>Địa chỉ: 14 Hạc Thành, P. Ba Đình, TP Thanh Hóa, Việt Nam</p>
+          <p>Email: vpdkdd@thanhhoa.gov.vn</p>
+        </div>
+        <div>
+          <p><strong>Liên kết nhanh</strong></p>
+          <p><a href="./pages/thu-tuc.html">Thủ tục hành chính</a></p>
+          <p><a href="./pages/dich-vu-cong.html">Dịch vụ công</a></p>
+          <p><a href="./pages/tra-cuu.html">Tra cứu hồ sơ</a></p>
+        </div>
+        <div>
+          <p><strong>Thống kê truy cập</strong></p>
+          <p>Hôm nay: 3.251</p>
+          <p>Tháng này: 124.560</p>
+          <p>Tổng: 2.458.300</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
